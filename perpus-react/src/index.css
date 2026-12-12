@@ -1,0 +1,8 @@
+@layer base {
+  body {
+    margin: 0;
+    background-color: #0c0f14;
+    color: #f1f5f9;
+    -webkit-font-smoothing: antialiased;
+  }
+}
